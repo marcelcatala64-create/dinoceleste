@@ -5,64 +5,200 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Paleo Park Builder</title>
+
 <style>
-*{box-sizing:border-box}
-body{margin:0;background:#101b17;color:#f2f5e9;font-family:Arial,sans-serif}
-header{background:#172c22;padding:22px;text-align:center;border-bottom:3px solid #8da85d}
-header h1{margin:0;color:#b9d58a;font-size:32px}
-nav{display:flex;justify-content:center;gap:20px;padding:15px;flex-wrap:wrap}
-nav a{color:#d7e9b7;text-decoration:none;font-weight:bold}
-.hero{padding:75px 20px;text-align:center;background:linear-gradient(145deg,#294b35,#101b17)}
-.hero h2{font-size:38px;margin:0 0 15px}
-.hero p{font-size:18px;color:#d0dcc9}
-.button{display:inline-block;background:#9bbd62;color:#142016;padding:13px 24px;border-radius:8px;text-decoration:none;font-weight:bold;margin-top:15px}
-section{padding:35px 20px;max-width:900px;margin:auto}
-h2{color:#b9d58a}
-.panel{background:#1b2c24;padding:22px;border-radius:12px;margin:15px 0}
-footer{text-align:center;padding:25px;background:#172c22;color:#bdcbb8}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #101810;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #17251b;
+    padding: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #a5d66b;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 9px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #a5d66b;
+}
+
+.hero {
+    min-height: 540px;
+    background:
+    linear-gradient(to bottom, rgba(0,0,0,.15), #101810),
+    url("1797876050680.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: end;
+    padding: 55px 8%;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 7vw, 68px);
+    text-shadow: 2px 3px 8px black;
+}
+
+.hero p {
+    font-size: 19px;
+    margin: 15px 0 25px;
+    text-shadow: 1px 2px 5px black;
+}
+
+.btn {
+    display: inline-block;
+    background: #79a943;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #91c65a;
+}
+
+section {
+    padding: 65px 9%;
+}
+
+section h2 {
+    color: #a5d66b;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.section-text {
+    color: #d1d8ce;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.card {
+    background: #1c2b20;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #344a34;
+}
+
+.card h3 {
+    color: #a5d66b;
+    margin-bottom: 12px;
+}
+
+footer {
+    background: #080e09;
+    text-align: center;
+    padding: 30px;
+    color: #aab5a6;
+}
 </style>
 </head>
+
 <body>
+
 <header>
-<h1>PALEO PARK BUILDER</h1>
-<p>Construye tu propio mundo prehistórico</p>
+    <div class="logo">🦖 PALEO PARK BUILDER</div>
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#juego">El juego</a>
+        <a href="#novedades">Novedades</a>
+        <a href="#descarga">Descarga</a>
+    </nav>
 </header>
-<nav>
-<a href="#inicio">Inicio</a>
-<a href="#juego">El juego</a>
-<a href="#novedades">Novedades</a>
-<a href="#descarga">Descarga</a>
-</nav>
+
 <div class="hero" id="inicio">
-<h2>La era prehistórica te espera</h2>
-<p>Construye, administra y descubre un parque lleno de criaturas extraordinarias.</p>
-<a class="button" href="#juego">DESCUBRIR EL JUEGO</a>
+    <div class="hero-content">
+        <h1>PALEO PARK BUILDER</h1>
+        <p>Construye tu propio mundo prehistórico.</p>
+        <a href="#juego" class="btn">EXPLORAR PROYECTO</a>
+    </div>
 </div>
+
 <section id="juego">
-<h2>Sobre el juego</h2>
-<div class="panel">
-Paleo Park Builder es un juego de gestión donde podrás construir recintos, cuidar criaturas prehistóricas y desarrollar tu propio parque.
-</div>
+    <h2>Un mundo prehistórico te espera</h2>
+    <p class="section-text">
+        Construye tu propio parque, crea recintos, administra
+        tus instalaciones y descubre increíbles criaturas
+        prehistóricas. ¡Tu aventura comienza aquí!
+    </p>
+
+    <div class="cards">
+        <div class="card">
+            <h3>🦕 Criaturas</h3>
+            <p>Descubre distintas especies prehistóricas.</p>
+        </div>
+
+        <div class="card">
+            <h3>🏞️ Construcción</h3>
+            <p>Diseña y organiza tu propio parque.</p>
+        </div>
+
+        <div class="card">
+            <h3>💰 Gestión</h3>
+            <p>Administra tu economía y recibe visitantes.</p>
+        </div>
+    </div>
 </section>
+
 <section id="novedades">
-<h2>Últimas novedades</h2>
-<div class="panel">
-<strong>Actualización 1.1.7.1</strong>
-<p>¡Nuevas mejoras y novedades en desarrollo!</p>
-</div>
-<div class="panel">
-<strong>Lanzamiento previsto: 27 de diciembre de 2026</strong>
-</div>
+    <h2>Últimas novedades</h2>
+    <div class="card">
+        <h3>Próximo lanzamiento</h3>
+        <p class="section-text">
+            Paleo Park Builder prepara su lanzamiento
+            para el 27 de diciembre de 2026.
+        </p>
+    </div>
 </section>
+
 <section id="descarga">
-<h2>Descargar el juego</h2>
-<div class="panel">
-<p>La descarga estará disponible próximamente.</p>
-</div>
+    <h2>Descarga</h2>
+    <p class="section-text">
+        El juego todavía está en desarrollo.
+        ¡Próximamente podrás descargarlo!
+    </p>
 </section>
+
 <footer>
-<p>PALEO PARK BUILDER · DINOCELESTE</p>
-<p>© 2026</p>
+    <p>PALEO PARK BUILDER © 2026</p>
+    <p>Un proyecto independiente de DinoCeleste.</p>
 </footer>
+
 </body>
 </html>
